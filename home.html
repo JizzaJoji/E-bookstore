@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Literary Haven - Bookstore</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="home.html">Literary Haven</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse " id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="collections.html">Collections</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="new.html">Latest Deals</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <div class="ms-lg-3">
+                    <i class="bi bi-search btn btn-outline-light text-light me-2"></i></a>
+                    <div class="collapse mt-3" id="searchBox">
+                        <div class="d-flex justify-content-center">
+                        <form class="d-flex" role="search" style="max-width: 500px; width: 100%;">
+                            <input class="form-control me-2" type="search" placeholder="Search books..." aria-label="Search">
+                            <button class="btn btn-primary" type="submit">Go</button>
+                        </form>
+                        </div>
+                    </div>
+
+                    <a href="login.html" class="btn btn-outline-light text-light me-2"><i class="bi bi-person"></i></a>
+                    <a href="cart.html" class="btn btn-outline-light text-light position-relative">
+                        <i class="bi bi-cart text-light "></i>
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">!</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container-fluid p-5 bg-light"> 
+        <div class="row align-items-center">
+            <div class="col-md-6 text-center text-md-start"> 
+                <div class="overflow-hidden position-absolute" style="width: 120px; height: 120px; top: 10%; left: 10%;">
+                <p class="h6 text-muted mb-0"></p>
+                </div>
+                <h1 class="display-3 fw-bold text-info">Book Store</h1>
+                <h2 class="h3 text-danger mb-4">Find New and Used Books!</h2>
+                <p class="lead text-secondary mb-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+               <div class="text-left mt-4">
+                    <a href="collections.html" class="btn btn-danger px-4">View All Books</a>
+                </div>                
+                <div class="d-flex justify-content-center justify-content-md-start mb-3">
+                    <a href="#" class="fa fa-facebook me-3 text-secondary"></a>
+                    <a href="#" class="fa fa-instagram me-3 text-secondary"></a>
+                    <a href="#" class="fa fa-twitter text-secondary"></a>
+                </div>
+                <p class="text-muted small">www.bookstore.com</p>
+            </div>
+            <div class="col-md-6 d-flex justify-content-center position-relative"> <!-- Right section for images -->
+                <div class="rounded-circle overflow-hidden border border-5 border-light-subtle shadow" style="width: 400px; height: 400px;">
+                    <img src="she.png" alt="Woman reading a book in a library" class="img-fluid h-100 w-100 object-fit-cover">
+                </div>
+                <div class="rounded-circle overflow-hidden border border-3 border-info shadow position-absolute" style="width: 120px; height: 120px; top: 10%; left: 10%;">
+                    <img src="image.png" alt="Books" class="img-fluid h-100 w-100 object-fit-cover">
+                </div>
+            </div>
+        </div>
+    </div>
+                
+    <div class="container">
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3 ">
+                        <div class="card book-card h-100">
+                            <div class="position-center">
+                                <img src="https://books.google.co.in/books/publisher/content?id=M53SDwAAQBAJ&pg=PP1&img=1&zoom=3&hl=en&bul=1&sig=ACfU3U2Lz0_4XfWJHNkQEVOk6UwFhlc96g&w=1280"  height="400" width="600" class="card-img-top" alt="Cover of The Midnight Library by Matt Haig">
+                                <span class="bestseller-badge badge rounded-pill">Bestseller</span>
+                            </div>
+                            <div class="card-body ">
+                                <h5 class="card-title">The Midnight Library</h5>
+                                <p class="card-text text-muted">Matt Haig</p>
+                                <div class="d-flex align-items-center">
+                                    <span class="fw-bold text-primary me-2">$18.99</span>
+                                    <small class="text-muted text-decoration-line-through">$21.99</small>
+                                </div>
+                                <button class="btn btn-sm btn-outline-primary w-100 mt-3">Add to Cart</button>
+
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card book-card  h-100">
+                            <div class="position-relative">
+                                <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAMCAgkJCAsJCgoICwsICAgJCAgICAgICAoHCQgHBwkICQkHBwgHCAcHBwkIBwoICAgICQkJBwcNDQoIDQgICQgBAwQEBgUGCgYGChAOCw4PEBASEBIQDxURDxIQEBAQEA8TEBAPERUSEw8RERAQDhAPDw8OEg0RDQ8ODxANEBAND//AABEIAMQAgAMBIgACEQEDEQH/xAAeAAACAgIDAQEAAAAAAAAAAAAGBwUIBAkAAgMBCv/EAFkQAAEDAgMEBQUKCAkICwEAAAIBAwQAEgUREwYHISIIFDEyQiNBUmJyCRUzQ1FhcYGConORkpOywtLwJDRTY3SDoaOxJTZkhLO0tcMXJidmdXaFlNHi8Rb/xAAcAQADAQEBAQEBAAAAAAAAAAAEBQYHAwIIAQD/xAA+EQABAwIEAwUGBAMHBQAAAAABAgMRAAQFEiExQVFhBhMicZEygaGxwfAUQlLRI2LhFZOio8LS8QcWJHKC/9oADAMBAAIRAxEAPwCoeOdJjE5haEBlWBPuiyBPyTH0hQA+/p/bqR2M6GWL4ietKLSQ1zV2YZPvqPqtNH91yQ2vqVcfYjZGDh7drDTQeciQRTP1i9I/X7/r1A7adLbDouYo4shweGnFTU5vRJz4Afzl9Ci+CjLaCo/qUZJ9D/qqoRhisg/EuhKBslMAD3xH+GetDex3QQw1hP4Q4/JXxCRaDCl+Cj2ffcOm/gG7nDoSZMR4zWScbG2wVfaIO9VU9qOmFicjMYzTMcV7DPy7vtc9jA/m3KV+MSp8xc5UuS7n2grhA3+bCxn+7pwxh9/ebAx6D4RQy73C7PVCAojidfiqY91Xm2m35YZEzFyTGbUe0FcFD/N9+lvjHTWwoM7Dedy8zUd79J0ACqswt3rI+BPrqeibAqqcrJr7LZL+pTxnsW6dVqFI7rtyy3pIHr/SmxM6d0fwRJhe0jIJ/tjqOPpwEvdw95U+VXxT/knQWxu0f80c/rAkrLTdhJ/kS/GP7dNEdiU/mX8KnHP+oLMx3qf8P70TB03D8+HOL9EgV/5NZTPTiY+Mgyx+WwmT/TNughzdlIT4k/qQajZuwrniaP62yWvLnYwAeFWvlRVv25bWfC8k+n706cL6YmEn3+ttZ+dyOSon/t9ejPA9+GESFybmxs17AMxbNfsu2HVPsS2JT0VH6EyoaxLYvL5F+ZUqbu+yzzWo1FV9n2rUrXwqHQ/1rYnMw2O+Fpi06C+AxFxtfsneBUqtsuiXhEnNUYRkl8UUtBU9lvnjf3FU5wjEJMRc2Hn2clz8i64CL7Qgdhfbpl7MdKjE2ODhMyRTtR0NJz841yfltuVLvW9zb6BRHQ7fGRVMzimHXelw1B5xPxEK9BWfj3QxnxT1cOl5knEQNSjPeyLgXsn9LisBWNg+/wDxXC3EYxWM9aS5C8o2H7TbgeRfs9Q/rpy7H9LKG/kLyHGNf5Xi1d6rwclnt6dMt7EmJLeSoy625lmJg2+0Y+s2d7Loe225S0360KHeo14KGhHv/YimyMIZUkqsHoB3SfEk9CNx75NUy2o2+nT1yedKxV+Bb8mwn2Q+F/rnHK5g2x/zZ/VwSsvZ6GKdv4lo5w4hy4ZVuOEYAwwkLWJPyrAcXxl/U6msDCtjM+3L6qOcE2Gaz4ipfStP+Ru8ZiaWjDgmhx2XDl4lOsbR0h5h0dZj4P8AB+KibZ3FIZ45hwx+qXCxbKWEFkdZGk7dp+l7fsVVJum0JJQiQEk8OAnhMT9islvnb25UEqeyypKYE/mIGm0xvoY60rtmd17pImjEeLPsVqO4v3gCpzZ7YWTJeWO00ROAhqYLa2QiBWlfq2AOmfJ5SnZsdiTMiWajiE59+M+phBIxjg6QOX6beqZgQctlnk+SofdjjaFimJa6tx3JUOaCNyTFsRdecaIWyIrP3C6vKsTdCXClIlKQdjxPIwSI4xFSisFbU6z3rijnWRMg6AHiMwBnTKSTBmKFo24SapIClCEiJBETmxryMuUREQecuOgjHcEcjvGw6mRtGQGOd2RiXNzB3qZ2x27oI0tiQ7iGDoMeQw6YDOFxyxt0HSERED5+X5Ur2exXCpmJYib7zYi8j6wHzV5GkfusEy0uezx8/DKv1vEXQ4qTnQEzKUGZkCNzPExyBoR3CG1tJyjunCvLC3EkZcpM6JEagATAkxS1jbEOuw3paW6UYmxczLmucIQG0ftV4DuTlux25KLFEH79JHZTLBlYRgVoum34xphYni0KHgsuMM2NIdlPRibCOjvAWzEiuuBvwDWVA2njvYNBZF3AidY6zrM4s7YQaj5mOnYbdpuB3+f0K/Hr96MyBp3mUSk+zkmeH5pE6cqZWGEshQS4fF3OYgKHt94REiR7GsCTxqtW8HdtJiWK+2Ao6pI2rbzD6Eo23fxd5z0hoQx3djJbTN6JJDz5uRng+8YUwNttljiymnjOCoPSbxSHJbfabEXBMh5DMxBsC5L6J+kBjGKBiT7scpqMGrKtqybysKPV2gIrQ5O/dXVT6lZUiDIJnXgdtz8zVRhzPcqKpKY0En6wPkKqljexrRJ2Kn0UstodnSbXMVTL56srvA2yf6yZutsIbgAhioC4BW91zn8dK3bSYylqk0nlGxJdMiDIvVpBieHsLaKjCVDz+gPyrQcOxR4lEpzJUNCFJPCTvHzNKBnFsu8i/SnFKK9lNtHY5Xx3SDjmQIubRe033C/T9eg3EiTPhUb1jJc+PtDwrJbiySZArSLa+caUFA60+Iby5Zce3OpuHKyocw1xMxz86jw+1RZPw5pHC8oAJwyARI1Tlrb7RedvfbSs3vXUNuZFA6gnQE7EDhJ48qOdsd4BTnG3SBA047bIohZ5i3dzXfaqf2E2cxEmznRBcRIqGpPA4IGJafNp895HYXgoJxjM0ig2qlm2IAqpkq93vU4sE3rQoZxkFyYvUAMVaYBlGnHXP4wTxOnzan4Pks5KMdKm05UiR8OcfSofuW7ooKUkKOYwJkAKKZJ4a7e8cKGt2uGOYhPajalhSXFRXjQjyK0jIi5+bu0cbtN3nW5syKbpD1CLMeRwA75RnAattM+UHLqxsK2mw2Hj0edHdVYqqr7jYtuajBuNnczaYWFzlyWOcnc8Fd91e96NExObJdF9xqazOZEWdNHEGQ+DolznYPIJenz0C9ePKCu6B9kRpxkzRCOzjAyqdHEzPKPv60vyxYsvPxrqcxcu1aOsa2iwNGDFmFiKuKBi06/NbyB0h5XCbaZ5tM7TspXx2zPuiZZdtokuX5FHC9Uv8pT5x9CaEZ7NMDxFQUPvpVht+G4JqO0kiCbrqMtxknxyK95k5DYutvDYHNHkXWeoYfhNMe2u6PgRMGcmPOudcbdjo5FAhsYCR3W3uS/rFnPZqN2XhUfiG/ucGKdeYBY7hxWY5Mnc4Bg20Ee4hMG7ucRMPQMKj5+8B0cMlRHgcNydLblHKM+N4964TDmNz8JSRtd4EpCl7EE8zqJHkNdRqZjhrSrsMPQ4EhKQVbDT1Gs+7b1oT2G3WlMbcfN4WGGSbb13AvQ5LxCDbIjeF3evP0KAseckRXjZInAJoyAhEyBPaH1KdO0m/SOkVqAxBYOKwAkqTBcV85XPqP3R3gAdS7+c/UpYb1dvGJYtv2o3IFFbeDyhoYD8G4JeI2/Xcv8AzdFtXKlElYgcPv4mmycHcTqlMoI1HL71negbaaC8prepkWXFbxcX7530ttr9Q8gIhRWhttMSbW3w3X8lMLbfaSM9I5l4EiJqARJkVvioF2v2kcZlAQgQ6TQt2mV6OBcX5QOXUqxVbSkq8WkgGJPqNNt9zPCueGOXENpW1CsmYAgJgxEAyeceyCOI1FAuIYWSJmufZ3k4h+VUUTK9uS5U1JOGxWh6xa4XWBuZjZkAN+lcQd4Gz7lDw4eJJzInFVVUFLLR8JC5fzH3u+34PjKjriyKDEifXyO3HlvzAqptrsPgqCSAOcDXiN+B0nadiaYL2MLKeaFpoQysBtsf1i8Xt1k7QkQyDQlbUkXIlaUrLrfDfWHjmzHVmmnFNFJ5LxbROIN+Erq99l5TQHe8CkiAVoJ2Kfhu9SqW3WonKTxnpUm040lIet/EhKVJCQPEozrCieY+snSsiLOIskVSXJMhRVzyH1aJsPj1FYHs6RCrlq5JxX1bu7U+04gJkmWeX4qdpuCoQd6sLfD0pRnj3cidY046z76lI7P0fXTA3cbOuPGQtABlZdzIKII+lz+1S3h4e6fHJfx5UVYAzJazIDMVIbVsIkVR9GvP4lLeyhNcr3s5c4g0UFo5D1I+VEO0uybwQwcMm7EcMBEV8pcN9135NB+G4g43nYSjnbdl57alJJGocykq3LwXstrywVxtFVXBUuHLkVmX3K6Juwv2jNJ19m3cOZKUIJ45RxJMncj4mvNuY4bgkRKqoqIhF5uaiHbQiVni4BpcnBEFFutLm5KgMbxYOGmKjknHMs86DcZ2mL5V+iu/eoiIHnypErs1cXb7N2qU5Pywknfnr8DXeQyv7rQzjEHOseRtcaL2L9aV5M7VC4tq55/RSi4cSoFKVCeU1r2HEN+B1JHuoG2nwde1PN/bQM/cvDjy9iL5qdeKwUJM+HGltj+EpqcE7eKrWfuuwspVROJYf3cOoGhrFHHnCQGyVV0kVG0RB5Q8Xc9nx1OYdDIkzTj28Eu/RrK3c7v9Y8yJMvk+Tmq+W4fopxpLKlc3cg9ijqc36H93SS5xzu3gymVLOkeQ60XZdl1rtPxjqg21z11JOuiQeO5iqAQJBKXHNckyT5hplyMYGW4y002gIAo2idqqXiIiqJ3c4xGYjPm63e4QWMooZol11xXfk0QboNmzdcN1FRBYBTVV9Ih5RH1+9Wg26lIbAQZKgSQNxGv0msQYU07eJLwypbUEpUZglcDYb6nLtOpjnR1P2dJhdFFzzQLhFeF3rVms7MgAoa552811uSFRLsaymrqGl+S5lcvbUdt0RHyinBc7sk+6NAHEBOVvY/Aff1r6mwbs8oNg3GqgkEqAgKURB03G0ydQI14AHxvbhG+A8fNcq5AhVh4DvQ5+ZckVcrrswu9b0az8e2HI2wUWzBW0XIyXxFZ5Tk8bdtLTHtn3BVSIlU1XiajlcXrDTUN98jwwVcpH3PQUjurq9w+5UUtHuUkawYPrrHUqB6VYTDsaFzty4+eo7aBmxcuGS9lAu7LFnFBWzBUIVTIu1F9n0aMNoRXz58B7VofC2Hu9IeEDhRnafGrZzD0PWntcdNuYoXxbFLUoAxXawc+GX00V47HvFUpT7T4GaHaCKufaXmr1iXfIc7tAMHiKQM3yRZIeTBPHb4Vnht43nzZ9vaidlFGESo0hOCpn/alAcbZO0CS1olcS3NxCVQH0myDx96s2RsiTCajWp315S5zELuXygAF35uklzaOtJ71Sdflyr1hWKvvuFK0Zmxvpw4x189+FGT0Um/ly7Ez81Ae0MpBVFXsz4pnlRfheNajfHPNOBCvmKgjb4sm1X5CTKo9d2VuwrerXFbFtNmXWvZIkdKl9isWc6y2033nyAQAyszJzulcfIPtn6dWK3W9IhYqqqOkOm4iWoWS23H+z4NSqRvzuPC9eIc13ZaPN3PtVk4Zj4omSrkqIakqpndy93v8ALQt1YNvKzHeoiy7SXNq2WEmUT7J1HpTn2722jFDjRY6ZabebxKOXlCEbvvXUd7HwSjRWTR1VSYpZtInC1sbBK79+/SFxnGNU80bQOPYPo0y9kmU6w2IkRoiJxXsTxlVQ9jmYKK0+JTeURoEaAcN9NOu9ReGdiyi6a/DPBTTdwFEkauypRSQFa7gHQHLpMGrPYLK0oGSgubp3IZJ2gI90ft0IHOW+5VTgvAVqdm4g48203wtZC0ck/Kr3Z2dFE4pTq0baDac2spAreXBe2iVhCcqs6lHUnjA36AaDShrF9oiIckz+mhBcL1Cz7c/Ovmo+m4SirwTs89YzWHoi8MvxVQ2qGLcS0kA/fGs6xa5vsR/hXLpKeQ0HoIrHwTBRaHPJM18+VZuL4CqheWaCnnRK9dr9tI+HsI64KmSJmIInZ61BmGb6EnsmotvN5d1TtsK30fUqRxDtOizWVJSVEGCeA6edX2H9im75Ldo6vIFJlKRqop4r6CZ9Kh8UbTPgvZ8vbQ9OwlCXNMs6gd5W3oxkHNFI3OKCi5co+KpHZTaZJDQuJwzTii+am+GdpUXik5k5SrQden7UjxTsjaYeXbBh4rU2JUDoR1B6cRvXXCsFb120evFtXBRwm15xC7mIeQ/g+/8AB0wY+wOHu+TZlSiIiWweqk5mA8/wYc5HZ4/J+w3Q8sMlyzEuKZjmJcRusu/LqQwd42SRwFtIeAnkKolwkHj9S6u+L4SziCg53ikECPCUweplJ/rxpLgCrm1V3TZmecftXZ/dzBBLglPqAlZIcWC5kBE26bZW38uobYsWG547/i3AoL3h7HYUPB3EXgG5lbUgOahgTZOiQ+W5dS0efTcs1Q+Eprzd7GIXq51krzBAJUBlEIBGQAiQ2WFyPvfF+P8AB0jukXt9NlNiEl0jQXVcQSbbDyhDYRcgB4BrKbzB127yf/IWf7vz/R9I6VbYsH02KwsQI59f/UfMUqdusOhN6fVZDj94LqqbOhpmhW5ZF39Tmc8Fl4jz2ajkCeIoCoTfKqWEipclp5cw8xmpD9NR6RiyuyXJO1cuHhT5PWH8oaz2MDdJFIW3FREzUhAlREyu4rll3eNMkJCEgKUT1Ma+gA+FY2htTpIQmegB+/OrD41uXdjrzoqEK9zLPlqe3ZYOuvmqLyCnalW36R+xaMykUVuAs7HFXNSEeUubxc9KzdiyjM3MhRcjS4SEVRRrOEYo4FKQ9uJr6jwzs5h/cN3ttIIGbLocx8+Hp7qm8Lc4Jw7e3hRIzHQvlo23r7PgLbDoA2OshqiAAp3fY9oaBIBLn/bVlYYo8lwIc4xHpTMLbvGu8CdNdPIxXyXg6ZKv46GH2cl+ijeY5woeDCVcX/DOtKtbjwyo1nOL4X44aTvS+x7BUkLa4iW5ZZL5xoa2hwluMKAzwHK1RT0aPNqsWajrlmhOegi8B9oqXuIY8TnaI/RbUhirOEErLiyFqM6awecVoeCI7QLaSoNNpSlOUFUhRA24KPXWBOvWgHa3ZQH1QjBCyTlz81fNmsH0eVMkFOwU81Z2J4sV2XD5ky4V0jTBL5EVflXhRHZ8YahxMvKzJOkiB8zUJj7N04644ltOZUhRG/I7xPxpjYTvQlNCIiTZC2BtgJtNmiCQ2Xdy8jb5bPY/CVOYFtsb6nryGmtNvUbLq7PM6JC1byAHxLjx/YoU2U2XYfbIjltMkJZC26BZFd3SFwD9O6/yfJWYWx7Klas2MPA7TW6y4er23eiDgOFz+m0+FnjpviLmFM51BoZxue6V1OhyQZkyQTMmk+C2YzFD0gjpP0PypgzNqh4AuJwzFSREIII3oJEQEPlQC3vX3nf+vSs34bbGEQzbnw5Cg7GcBsoOT1zb7Tupzs2d9sbwPUCzkru5sK2ioPXoPFUS5DcUE8nfcRaN4+h8HQXtnu/YILVxCCmpeJKROIDfctIis+M5vi+Tk9Osk/EYet4EMpGs6Nn6J6U6xu2QLNQSokwfygfEJHzpTf8AT9iN6HqNZiDgZdVjadjmhcit6OmX8XZ5lDMbEyrCdx2T1dZiSHEJ2Wd4AqA2pkJPEVgKgDmqZW2WZVIN7sI/VRf98YFysq4UfNzXQhDVJkRssJ1QtALzb8peHgvqAlHlhgJ6c0yRPmFkR/WqjQm20DCANQD4Y56agfDSsmwwLb75wqIKWlKBBIIMpAMg8z5Vto3xkT8JsCBUOISjct2ZAXeIqUEWKOq24mXMFpe0NXbw1WMUw9dREVHQQdVBFHAd9Fz7dU62o2XchySjuIuYGqivyj4SH8JWe3WHlpLdwlWZCo1+EH/k19BdnsRS6ly0IyrQVeHod49/DrTD292gFyHDDPi0Dgn83MFv6NBADkufy/NXHnlUR+bNK+p9XbViworAVGoA+AimjDAYbyJ2lR9ST9a9HvnX56XW1u8jTJQbRM8shX5CphShzFfoofhbMsiquKAkar3iTNUoy7fefIaSrKgCSefT7NM7QtIOdxObpScZ2defVVVSG7ipqOa1F4rsaKDarzyr8t9i/c06duNx1QVt+TsRKTk6GaEqqi8VVc8qEtcWtLclKbXMRxWdT10EelH3uH/2wCpb62wBoEkR7wQZpe43u7FVzR6Sip2Lfmifl1BT8Hkt5EJI4g/NkdMXFpWSZfLQukhc6cKxazuEx+Fy9Un6GsrvuzqbN4hu4WZ32+kVi7D7yM3k4c7ZIVppwuEvENOpzfs6ZE4sXDFNXFc1FhNq4hlYfwl9/fH9Ok/MigWRIKXD4kTjWXHc4fTXlV6tCO7BlJ2nhXWztjmP4mFqH5oiR5Uyl3xHmeUXDkRwAA2xiCDRC24bokTYHYR3l3z1O4FA28XfY4YoPUcGyQbEH3uZyQNQ3S9nnIu5p1gG5/YnGgjbF7j2ebglLkLUVgmgcdZY/DnwxQnvO2qWVI1dCIxk2go3BjjGYyuM7tMeF/NZd5wAPQryxuMvVIbSZqRo85knn1HBEf0a83Y6OZIvDNMs6J8MIPfFFNURuAwIkq9mYDaX4njL8mmDjsAH9Mnz0gD1IrObCzS4pxvMAl0ttT+kFaVqUeiUtma2Xbnd7yg1wJUVUsdb9L1vbpg754Ky4jaraTipqRXkQUMxHvNkX7+P0KplL14shFHPgqLmnYtPLZ7eOcmBKaAl1YQBOYtXLK3kkCPqft1mDN4tpnuUSUKGmug1B/eDzr6BxPAw0+3fW0RmBJ5TA16Sdf5Z5VApiHDLLJR4EK+YvFX0pnDNPOtRu1G0TDjITGyFCMkF1u7jf4itqb6PmypYriTUVM1bz1JBivcjtl5T2NTlYD13QpvaXTiobTudB9/OmTwSzbLunRlSgEqnhG469I3o7i7k8RWB74aSaCtK73h1ND+U0+/ZZz+xz0GYbhamoinFTIRFF4JcRco1sDiyJnvkUZYuWHJEBtt25i3XHiqaepraJtloWaeWbOfdOqh7c7Ee92L9WXOzXbcjqvijuOcvtafMB+uFWlqw0wrM4SRt4ufMdDWcYL2kcvlONO5ArL3iAkz4T+U6nxJ0zDQ9KjN5O4rEYMfXeaHTQkAybMXLbu6RW9wPi7/YpW7G7nJuLOOMwwAzZBDNHHRbyQis8dX73rb448PEGYMwQWLiMcgMjRLAMnCaG/8AmXEXTPPuchcEvoI6Pu5R7CMfnitxxZEVs4Ty9igj63Ml/OsZinrhYfjqlYxhLX8NCAVTB09nSdRUU5e3FzZuXN24ULyZ2xqEODMEqA19pPEbxrtrWvHYrcxNxWccGKAE+0LpmBuCAILJCBcx8nfIaYkj3OraFU4xo3zZS2M/06PeglIVdrJCf6PiH+8NUmulRvhnxtqMQbamTGhamHpIzKdbs5Q7th8tEHGWbtPsJCTpqnWeOxEV2urS7tcRNuy9+RKvFJGukb0st6G5TEcIdFmdGNhXPgzK02jt72m8zqMFZdzgDl4UVbe9FbF8OgDiL7LRRT0spEaSzIb03h8m4WkZ2sucvP8AB6hB6dXJ3g4w7im7TrmJcZANA80+4OTim3P6uw97T8YtO/xg8ReOlH0BekShl/8AzU8deJiCONxRNLxaMxM3I5f6M/zZfyb/AOEUwkrhlBcy7TtH3tRTWMXXcKeCUktLKVj9QG5SZ9+s6UiNz/RrxXGW3XYMdDbYJAcccdbYb1CG60SdMLjbDnOzuXh6dIPbeHpSTZJWzVozAybcFxsiErLm3A5HQ9cOQ62IdOPfm1s/Cb2VwkCYHq4lNkZrqKw7eWiJ98npfMb73oHYPfPT1aY/tGqO8MuCca/gwJyp3G9K7zGVvtFxyEtk+ERrHM+deOMYkoKlooioVyFWEmNFpuiudz5gRF6qERqn1morUfiOIKa5rWINMENAASKg3btYWcitNR6gg/AmtgOJb3sOgn5dxHRU1TTS07QH0RA7/Kf1f6lJba7pYo3JdPC2dAH4xxy1luW1wbTtEeTL0F7E9CkTsZtacObHmIgmUWSzIQHEvA1ZcByxwV7zblthiXaBL21vY6SG5PDce2OkuQYsQSl4YGIYe6xFZbdUwAMQZASaC8Vft0DTP446nbPs7bW5zKJUeu3pVpifbm/u8yGj3aFCCAZJHXh7wAetadd2e8RwxIXVUrTzRV7bSq3nR06YMfA4slG4mrJl8BlrJEQbEW/Ijo6J3A28RGflA1OQPi6pn0Y9iHMSxaPhzed0yQy1ciZ2ARZuPezHZQnvsV+gmPudwoWkjJCg2ozpoCxmFNWhHS71l/zXUZ+A/jKcbOX3cxRqe1yxhrdneAvJO4KiPZVIkgyfKY0rU3hnSvxa5F99cQVULPIpr6p3vEJnYXsU5t6/TFYxVIriw1afhugSvDJEwNvkNxu3RC3ygiYeUPTS/wBPNau7091yYbikvD3E4xJJgBEnE2O+y5/WMk2f262ndHjc1AwrZtgpUaMpNxDmzHHo7Ljg3iUokIjDNdBq1v8AqqUM2y3itnOQOM67GtAxXGrG1btr920bUokhHdqKDCk6yAIIiBBnfSqR9KTpJBjbzLoMGwjDJNqJO6t1zl13AG7aLt0nuljmGwW4cuIcso/K1ISSjRdX+LBy9hxSNvuX5pyWdvfOV6A2jieP4o/IjxzF9gn22HGWjaZ1JYmLbbZBYItgWnyeAEqxe/LezsrgcluNPgxkceY1w0sKYeTSvNriVnevAuH0Uxs2VSbkue1vpvUz2hxe0LaMFbsjlagpGckgkSdYniQdYPLlrw3DdKAMFxZ3Eyjq+jrUkEZF4WlTXeB3PU0T4Bbl3KY+0Huiez7kgpTuycF19wrzfediOOGfpqRYYdx+vTpkdP3YAeBRA4eb3jZX9SqVe6F9IPAMYPD1wNkWkjDOSXbAbhXK6sTS7geV+De9j7dN7dgNJygyJmoTE8WTfPd4topXlCZzHYcKy+k/7oBN2gaCLotQ4bZCaRGXCcIzH4PWesbuBvwADbbfj57A01NuM35jhOLxMRJtXhhvapMgemp+TMLbrDt738nW3rdxumw09i4jxQMPVwtl4rhOlDjK4rpYS0SuE5o3X3899ak/c+MJZkbY4Wy+2280b0lDaebF1srYEoxuA7wLIxE/sV7UwCcx3pYnFClosoTCfnNfOl/0mG8fxY8RbYOOjjDDaMm6LyppBbdcIB3/AGKrc66qrn8tfoQ6Q+L7J7OxWpeI4Zh4tSJHVwVnB4j5aum67zCLPdsbKkJF6de7YiyWBFFF4KR7OsqifTYwZ/cWuyEgSaUOvKWAngNq0zV2T91rfpt30J9k9pMLGREhwmEmR0dg4lhkcYZjqChNuk2yDAO8e+zKbv74+TNMw0N49hBsPusHlew640eXFL2zICy+a4a60PWJJikK8yKn0pW7r3IzfL1/ZnqJlm7g0g4+SrmSw37pEYi+2r7AepGqnO2HRjw1/PT1IxLxtTyjX5s/1HKa3udm7mRgW0KojzLkXEo5xnUFSBRebLXjOWF47hJj/WDpi7ZFIKkEH5+hodL6T9/XamN0Jeh172baY7LJvKPh76s4WqjyZYiPXfJl6cSAbcU/6QddD6XX/aYjGp/A0AsCyu5Os6l+pb3L/fW2Lf6AVc3f5vI96sGm4gIopx4xkyOWd8oh0mBL5leJsSX0PxV+fcJkkH0kKrmqLmqrirz6t1+pd6d/lKUOoXlCkgxO9PbEIUVBfKB0nj7q27dLDo1df2nwmQIZtTnUj4gqJwQYglKuIvTkQxeZ/wBXbov90S3nJCwAowlk5ibgxhRFyVI4+VkF7FgiwfzSKc24beaGL4PCxIbc5UYHHBTsCSiK0+A/g5AuN/VWs73SDe713aAogFm1hTQx0RF5VkuWPyCT1uZtg/6PQFw2G0LUjdX3+9PcLuV3VzbNP6oZnT3yPjlHkKY3uWWXvrO/8PD/AG7VWn6RK7J9ab9/EhLI6smj1oXlPquo72aXLZq6n151VT3Kg/8AKc7+gB/vAVaDpLdC+PtDKbkuyn2FYjdXQWm2zRR1HXbufz5uL+KudslQtwEgEzx86Lxl1leLLW8spTlGqd5y6D30k38Q3U5rd7y5ovHMJf7FazOmMWELtFL95dD3uyi9V6tqaWfUouvbq8/8Z1s/XvrYg/7irhy5/wCVp3Fc/wCLMft1Trp79CqPsocAWJb8n3wGYR6zTben1ZYttul3r9cvyKaieVR2YFWiifOtt27H/MWH/wCU4n/B2q02e5tf574T+Glf8Om1uU3Xj/1Ghp/3TiJl/wCjtVp49zdwYx21wolFURHpWef9Am10CSdhQ071uS6VHRnw7aSE1ExF6Sy1HkpIbOK8wyauo061kRSGHwtscLhZnVa8N9x92UU0yl4u5lx01nQlQvzWHgf5JpXT3ZmGh4BBRVVMsXFeCZ5/wKbWo7Z/ZWSrgmw1JUgJCBwEVvJU7pIXhP7dd22FueyK5KWEjxGK32b/APaV7ZbZY1wbDyfTDomkw2JircSM23b1t4XT15IR/hjAEM3PKEZgOo4n5/3cMMyVx00QnCIiI1zIjJbiIvpKv0YbKR3sR2XZF9c38QwBkX1LiqyJOHCLl3pZuuFWkvB9ysce8DzypmhKXkkT0u/46NsrI3BIHDma4PPpbEn6fMkCrPBtEWWS5L9NZEPFAUxyVQJSS0xIktK7vUIG4qfL/ilY7s7/APUqXGMvoETPmJroMPSTKdPIxTQnuSCbVetKYpYqgbpHnd3eX9uonFdhSLNHG4jqIqIRIrbno90g72ndz0vjnfPWK5ixJ2EqfQteG8ffQRMe4Ecv5o4H16alDDSeOvUD6AH40wWNgbAQW0JsdRQEGJbzSIVpmRaYH3PX0+/Qm/uVjOERkLwkSXmTjhKZEV9xFqheR3iV/oeOs7DNshGEqKjBPuSUabNxx9DaY0z1HCEHgY75N2Gbf8vfqfFljm0GHrKaFt1CbJ2YTpPOC0iMR2/4OyP8Ns/hbwlzm4wfOHwYUK52ubRmS6lwxm17pCh4RJ2c46hMgSoEDqe3ht2nVsgeS3B+9AkLdqkdwkZlPNFyCRMSBTMXCC24mvBzDznyfbr5i2DvgKquKzeCLmIzHFNLXtLu3+n9yup7xGVxJGzRkI6PohkBciMN/CEJdZlc7gCVlj7nOfJUtim8bCTdj6ZI0yQPyJTjx5uiGtpMxBbavPW5bAsbcPQPVPk8m2d/3FapU3nQshSQowwnTwkxo4dVFJACQoyRuNa7qYxHUE/5p+rZ+JqGf2BkgqouK4hwzzVJrypy6V3cP+eH79Du0O5/rCIT0qZJ0xVW9R8n1QS1fgxO+3U6uX3KYGF7ysJGRKVwoytC6nVAE3F1GOruynBbLWYte5W4rJvOWa52GFLzDt/DBswmiCI25KmmEqUTryHGgC9HtccHW0BecApHxHwYM2c531+tdqGTshZIyknuEAQpBXsXZ8IEKjZfhE0uXYXX5sv96r6N8akoGwL9itjIxGxvTa0yxF5sLCLq4i22B8zPsN9yyorAd1eietHjqBsmYC4sogdEhGwiHnA7LCLn9ADqLc3pxjw6Y+cphuW6CvYdD1XC0GG5bQaZFZoOyZEbrHkTcvAGmD8pr+TG99G2kBMPQoktTlIcWK6IvOEmqzHddmz2+ewo8t5yOwx39Pq8q3vgtGJ7UAr7tDSpK8olkACAkkznOmsZpiQoAEQo8P7OXGZawNP1LP8At+4ps4311wFR6SwQNI44iPSiftJnlIhF28xPmLn8nQzMFtDcByYyuibQHpuCjXlO6Wp3LP8A7+g5VNpWNOn3jJc/lKvNv66aqxa9AhKkj/56j+blIOkazHCuAsmCZ192UfQn41Zl/pZSGERuK9LQQSwM5b9giPdtG+wQpfYrvalyDuJwuJXLkvFSupbM1JQy+mg3759z2l+mnyplb27TZlKRPM6n1Mmr0n/81Gz4ydvz+auVyo5waV+MGFVCNFn21Hy3FTzr5q5XKEFUjY8VYBPqv7+rWDLrlcronemQodxNv/H9qhec128V/H61fK5TJuhLioiWz85efz1AYkzxy49vy+sFda5RjdI3ONDEn9/uVgHX2uUxTtS1ddwGvVkuH11yuV6ryKz4Y5pnUw0HD6q+1yuCqPZr/9k="  height="400" width="600" class="card-img-top" alt="Cover of Project Hail Mary by Andy Weir">
+                                <span class="bestseller-badge badge rounded-pill">New</span>
+                            </div>
+                        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+                            <div class="card-body">
+                                <h5 class="card-title">Project Hail Mary</h5>
+                                <p class="card-text text-muted">Andy Weir</p>
+                                <div class="d-flex align-items-center">
+                                    <span class="fw-bold text-primary me-2">$24.99</span>
+                                    <small class="text-muted text-decoration-line-through">$32.99</small>   
+                                </div>                             
+                                <button class="btn btn-sm btn-outline-primary w-100 mt-3">Add to Cart</button>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card book-card h-100">
+                            
+                            <img src="https://books.google.co.in/books/content?id=FrXsTNgkEqgC&pg=PP1&img=1&zoom=3&hl=en&bul=1&sig=ACfU3U0ol-77rLg9_jHIcXftwt83puwRmw&w=1280"  height="400" width="600" class="card-img-top" alt="Cover of The Song of Achilles by Madeline Miller">
+                            <span class="bestseller-badge badge rounded-pill">Only Few Left</span>
+                            <div class="card-body">
+                                <h5 class="card-title">The Song of Achilles</h5>
+                                <p class="card-text text-muted">Madeline Miller</p>
+                                <div class="d-flex align-items-center">
+                                    <span class="fw-bold text-primary me-2">$16.99</span>
+                                    <small class="text-muted text-decoration-line-through">$24.99</small>
+                                </div>
+                                <button class="btn btn-sm btn-outline-primary w-100 mt-3">Add to Cart</button>
+                               
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card book-card h-100">
+                            <div class="position-relative">
+                                <img src="https://books.google.co.in/books/publisher/content?id=fo5REQAAQBAJ&pg=PA1&img=1&zoom=3&hl=en&bul=1&sig=ACfU3U1JPo9J8o2UqMIQ1Se8bfLWB2EPZA&w=1280" height="400" width="600" class="card-img-top" alt="Cover of Atomic Habits by James Clear">
+                                <span class="bestseller-badge badge rounded-pill">Sale</span>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title">Atomic Habits</h5>
+                                <p class="card-text text-muted">James Clear</p>
+                                <div class="d-flex align-items-center">
+                                    <span class="fw-bold text-primary me-2">$15.99</span>
+                                    <small class="text-muted text-decoration-line-through">$22.99</small>
+                                </div>
+                                <button class="btn btn-sm btn-outline-primary w-100 mt-3">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                    <div class="text-center mt-5">
+                    <a href="collections.html" class="btn btn-danger px-4">View All Books</a>
+                </div>
+            </div>
+        </section>
+    </div>
+       
+        <section class="py-5">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdh04_EZ9iqRWfh5X37XYf08Kfib0MlSmSmA&s" height="600" width="400" alt="Bookstore interior with cozy reading nook" class="img-fluid rounded">
+                    </div>
+                    <div class="col-lg-6">
+                        <h2 class="fw-bold mb-4">Why Choose Literary Haven?</h2>
+                        <div class="d-flex mb-4">
+                            <div class="me-4">
+                                <i class="bi bi-check-circle-fill text-dark fs-3"></i>
+                            </div>
+                            <div>
+                                <h5>Curated Selection</h5>
+                                <p class="text-muted">Our expert staff hand-picks each book to ensure quality and variety.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex mb-4">
+                            <div class="me-4">
+                                <i class="bi bi-check-circle-fill text-dark fs-3"></i>
+                            </div>
+                            <div>
+                                <h5>Free Shipping</h5>
+                                <p class="text-muted">On all orders over $50 with our exclusive membership.</p>
+                            </div>
+                        </div>
+                        <div class="d-flex">
+                            <div class="me-4">
+                                <i class="bi bi-check-circle-fill text-dark fs-3"></i>
+                            </div>
+                            <div>
+                                <h5>Local Community</h5>
+                                <p class="text-muted">Join our book clubs and author events to connect with fellow readers.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-5 bg-secondary text-white">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8 text-center">
+                        <h2 class="fw-bold mb-4">Join Our Newsletter</h2>
+                        <p class="mb-4">Get the latest updates on new releases, author events, and exclusive discounts.</p>
+                        <form class="row g-2 justify-content-center">
+                            <div class="col-md-8">
+                                <input type="email" class="form-control form-control-lg" placeholder="Your email address">
+                            </div>
+                            <div class="col-md-4">
+                                <button type="submit" class="btn btn-light btn-lg w-100">Subscribe</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+  
+<footer class="py-5 bg-dark">
+        <div class="container ">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <h5 class="fw-bold text-light mb-3">Literary Haven</h5>
+                    <p class="text-light">Your premier destination for discovering extraordinary books and fostering a love for reading.</p>
+                    <div class="d-flex mt-4">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook fs-4"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-twitter fs-4"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-instagram fs-4"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-goodreads fs-4"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-md-2">
+                    <h6 class="fw-bold text-light mb-3">Shop</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white-50 text-decoration-none">All Books</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">New Releases</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Bestsellers</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Deals</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Gift Cards</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-2">
+                    <h6 class="fw-bold text-light mb-3">About</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white-50 text-decoration-none">Our Story</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Events</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Book Clubs</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Careers</a></li>
+                        <li><a href="#" class="text-white-50 text-decoration-none">Press</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-4">
+                    <h6 class="fw-bold text-light mb-3">Stay Connected</h6>
+                    <p class="text-light">Subscribe to our newsletter for the latest updates and exclusive offers.</p>
+                    <form class="mt-3">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Your email">
+                            <button class="btn btn-light" type="button">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="small text-light mb-0">&copy; 2023 Jizza Joji. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <ul class="list-inline small mb-0">
+                        <li class="list-inline-item"><a href="#" class="text-white-50 text-decoration-none">Privacy Policy</a></li>
+                        <li class="list-inline-item"><a href="#" class="text-white-50 text-decoration-none">Terms of Service</a></li>
+                        <li class="list-inline-item"><a href="#" class="text-white-50 text-decoration-none">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
